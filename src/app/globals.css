@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #1A2E1A;
+  --color-oat: #F5EDD3;
+  --color-terracotta: #C4622D;
+  --color-soil: #3D2314;
+  --color-cream: #FFFBF4;
+
+  --font-editorial: var(--font-cormorant);
+  --font-body: var(--font-lato);
+
+  --animate-reveal: reveal 1.2s cubic-bezier(0.77, 0, 0.175, 1);
+  
+  @keyframes reveal {
+    from { clip-path: inset(100% 0 0 0); }
+    to { clip-path: inset(0 0 0 0); }
+  }
+}
+
+:root {
+  --background: var(--color-cream);
+  --foreground: var(--color-soil);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-editorial), serif;
+  font-weight: 500;
+}
